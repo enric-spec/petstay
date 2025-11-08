@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>PetStay - Hospedagem para pets</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div style="display:flex;align-items:center;gap:12px">
+      <div style="width:44px;height:44px;border-radius:10px;background:white;display:flex;align-items:center;justify-content:center">
+        <span style="font-size:22px;color:var(--orange);font-weight:700">🐾</span>
+      </div>
+      <h1>PetStay</h1>
+    </div>
+    <div style="display:flex;gap:12px;align-items:center">
+      <button class="btn" onclick="alert('Faça login')">Entrar</button>
+      <button class="btn" style="background:transparent;border:2px solid white" onclick="alert('Cadastrar')">Cadastrar-se</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="assets/banner.png" alt="Pets felizes" />
+    <div class="overlay"></div>
+    <div class="content">
+      <h2 style="font-size:36px;margin:0">Bem-vindo ao PetStay 🐾</h2>
+      <p style="margin-top:8px;font-size:16px">O lugar onde amor, confiança e cuidado se encontram.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="about card" style="margin-bottom:28px">
+      <h2>Sobre Nós</h2>
+      <p>O PetStay nasceu do amor pelos animais e da vontade de conectar pessoas que cuidam com carinho. Nossa missão é oferecer uma plataforma segura e acolhedora para que tutores encontrem anfitriões de confiança, proporcionando conforto, cuidado e tranquilidade a cada pet. 🐶🐱</p>
+    </section>
+
+    <section class="steps card" style="margin-bottom:28px">
+      <h2>Quer hospedar pets? Veja como é fácil!</h2>
+      <div class="steps-grid" style="margin-top:12px">
+        <div class="step">
+          <div style="background:var(--orange);width:56px;height:56px;border-radius:999px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700">1</div>
+          <h3 style="margin:12px 0 6px">Crie sua conta</h3>
+          <p style="text-align:center">Cadastre-se no PetStay e monte seu perfil de anfitrião.</p>
+        </div>
+        <div class="step">
+          <div style="background:var(--blue);width:56px;height:56px;border-radius:999px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700">2</div>
+          <h3 style="margin:12px 0 6px">Adicione informações</h3>
+          <p style="text-align:center">Descreva seu espaço, horários disponíveis e tipos de pets que aceita.</p>
+        </div>
+        <div class="step">
+          <div style="background:var(--green);width:56px;height:56px;border-radius:999px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700">3</div>
+          <h3 style="margin:12px 0 6px">Receba reservas</h3>
+          <p style="text-align:center">Os tutores podem encontrar seu perfil e enviar pedidos de hospedagem.</p>
+        </div>
+        <div class="step">
+          <div style="background:var(--orange);width:56px;height:56px;border-radius:999px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700">4</div>
+          <h3 style="margin:12px 0 6px">Cuide com amor ❤️</h3>
+          <p style="text-align:center">Acolha o pet com carinho e receba avaliações positivas!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="search card" style="margin-bottom:28px">
+      <h2>Encontre o lar perfeito para o seu pet ❤️</h2>
+      <p>Conectamos tutores e anfitriões que cuidam com amor. Seguros, avaliados e prontos para receber seu melhor amigo.</p>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Digite sua cidade ou bairro" />
+        <button class="btn" onclick="alert('Buscar: ' + document.getElementById('searchInput').value)">Buscar</button>
+      </div>
+    </section>
+
+    <section class="hosts" aria-label="Anfitriões">
+      <div class="card host">
+        <img class="host-img" src="https://images.unsplash.com/photo-1619983081563-430f63602796?auto=format&fit=crop&w=800&q=80" alt="Mariana" />
+        <div style="padding-top:10px">
+          <h3 style="margin:0;color:var(--blue)">Mariana Lopes</h3>
+          <div style="color:#666;font-size:14px;margin-top:6px">Belo Horizonte, MG</div>
+          <p style="margin:8px 0">Aceita cães e gatos</p>
+          <div class="price">R$ 80/noite</div>
+          <div style="margin-top:8px"><button class="btn" onclick="alert('Contato com Mariana')">Entrar em contato</button></div>
+        </div>
+      </div>
+
+      <div class="card host">
+        <img class="host-img" src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80" alt="Carlos" />
+        <div style="padding-top:10px">
+          <h3 style="margin:0;color:var(--blue)">Carlos Silva</h3>
+          <div style="color:#666;font-size:14px;margin-top:6px">São Paulo, SP</div>
+          <p style="margin:8px 0">Especialista em cães de pequeno porte</p>
+          <div class="price">R$ 100/noite</div>
+          <div style="margin-top:8px"><button class="btn" onclick="alert('Contato com Carlos')">Entrar em contato</button></div>
+        </div>
+      </div>
+
+      <div class="card host">
+        <img class="host-img" src="https://images.unsplash.com/photo-1558944351-c5f9891c6f92?auto=format&fit=crop&w=800&q=80" alt="Lívia" />
+        <div style="padding-top:10px">
+          <h3 style="margin:0;color:var(--blue)">Lívia Santos</h3>
+          <div style="color:#666;font-size:14px;margin-top:6px">Curitiba, PR</div>
+          <p style="margin:8px 0">Ambiente familiar e espaçoso</p>
+          <div class="price">R$ 90/noite</div>
+          <div style="margin-top:8px"><button class="btn" onclick="alert('Contato com Lívia')">Entrar em contato</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="comments card" style="margin-top:28px">
+      <h2>O que dizem sobre o PetStay</h2>
+      <div class="comm-list" style="margin-top:12px">
+        <div style="padding:12px;border-radius:10px;background:white"><em>“Amei o PetStay! Encontrei uma anfitriã incrível para meu gato, super confiável e carinhosa! ❤️”</em><div style="margin-top:6px;font-weight:700">— Juliana P.</div></div>
+        <div style="padding:12px;border-radius:10px;background:white;margin-top:8px"><em>“Deixei meu cachorro por 5 dias e fiquei tranquilo. Ótimo atendimento e plataforma fácil de usar!”</em><div style="margin-top:6px;font-weight:700">— Rafael M.</div></div>
+      </div>
+
+      <div style="margin-top:14px">
+        <textarea id="newComment" placeholder="Deixe seu comentário sobre sua experiência com o PetStay..."></textarea>
+        <div style="margin-top:8px;display:flex;justify-content:flex-end"><button class="btn" onclick="addComment()">Enviar comentário</button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 PetStay - Criado com amor para quem ama pets 🐾</p>
+  </footer>
+
+<script>
+function addComment(){
+  const v = document.getElementById('newComment').value.trim();
+  if(!v) return alert('Escreva um comentário antes');
+  const list = document.querySelector('.comm-list');
+  const div = document.createElement('div');
+  div.style.padding='12px'; div.style.borderRadius='10px'; div.style.background='white'; div.style.marginTop='8px';
+  div.innerHTML = '<em>“'+v+'”</em><div style="margin-top:6px;font-weight:700">— Usuário Anônimo</div>';
+  list.appendChild(div);
+  document.getElementById('newComment').value='';
+}
+</script>
+</body>
+</html>
